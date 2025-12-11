@@ -1,0 +1,4 @@
+update_interval: 30
+default_volatility: 3.0
+save_interval_runs: 4
+max_price_change_percent: 5.0

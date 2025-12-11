@@ -1,0 +1,11 @@
+name: TradeSystem
+api: 5.0.0
+main: amirxd\trade\TradeSystem
+version: 1.0.0
+
+
+
+
+permissions:
+  trade.use.cmd:
+    default: true

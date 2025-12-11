@@ -1,0 +1,140 @@
+currency:
+  bitcoin:
+    min: 100000
+    max: 1000000
+    start_price: 160000
+    volatility: 3.5
+    image: none
+
+  ethereum:
+    min: 80000
+    max: 950000
+    start_price: 120000
+    volatility: 4.0
+    image: none
+
+  tether:
+    min: 90000
+    max: 100000
+    start_price: 95000
+    volatility: 1.0
+    image: none
+
+  bnb:
+    min: 70000
+    max: 900000
+    start_price: 100000
+    volatility: 3.0
+    image: none
+
+  solana:
+    min: 40000
+    max: 1000000
+    start_price: 60000
+    volatility: 4.5
+    image: none
+
+  dogecoin:
+    min: 20000
+    max: 600000
+    start_price: 23000
+    volatility: 5.0
+    image: none
+
+  tron:
+    min: 15000
+    max: 400000
+    start_price: 18000
+    volatility: 3.0
+    image: none
+
+  cardano:
+    min: 20000
+    max: 600000
+    start_price: 35000
+    volatility: 3.5
+    image: none
+
+  polkadot:
+    min: 15000
+    max: 500000
+    start_price: 27000
+    volatility: 3.0
+    image: none
+
+  avalanche:
+    min: 30000
+    max: 700000
+    start_price: 45000
+    volatility: 3.5
+    image: none
+
+  litecoin:
+    min: 50000
+    max: 750000
+    start_price: 80000
+    volatility: 2.5
+    image: none
+
+  ripple:
+    min: 25000
+    max: 800000
+    start_price: 50000
+    volatility: 3.0
+    image: none
+
+  shiba:
+    min: 5000
+    max: 300000
+    start_price: 10000
+    volatility: 6.0
+    image: none
+
+  polygon:
+    min: 25000
+    max: 600000
+    start_price: 32000
+    volatility: 3.0
+    image: none
+
+  cosmos:
+    min: 20000
+    max: 400000
+    start_price: 25000
+    volatility: 2.5
+    image: none
+
+  toncoin:
+    min: 30000
+    max: 900000
+    start_price: 40000
+    volatility: 3.0
+    image: none
+
+  aptos:
+    min: 20000
+    max: 700000
+    start_price: 28000
+    volatility: 3.5
+    image: none
+
+  pepe:
+    min: 5000
+    max: 200000
+    start_price: 7000
+    volatility: 7.0
+    image: none
+
+  near:
+    min: 25000
+    max: 650000
+    start_price: 33000
+    volatility: 3.0
+    image: none
+
+  uniswap:
+    min: 30000
+    max: 700000
+    start_price: 40000
+    volatility: 3.0
+    image: none
